@@ -6,7 +6,15 @@ TacoMan fights the aliens invading Earth by throwing tiny tacos. Rishi's friends
 
 ## Play
 
-Open `index.html` in any browser. The whole game is in that one file: no install, no build step, no assets to load.
+Online: https://fossilbrainz-kp.github.io/tacoman/
+
+Install it like an app, with its own icon and full screen, working offline after the first visit:
+
+- **iPhone/iPad (Safari):** Share button → Add to Home Screen.
+- **Android (Chrome):** menu ⋮ → Install app (or Add to Home screen).
+- **Computer (Chrome/Edge):** the install icon at the right of the address bar.
+
+Or open `index.html` in any browser. The game itself is that one file; `manifest.webmanifest`, `sw.js` and `icons/` make it installable.
 
 ## Controls
 
