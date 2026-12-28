@@ -6,7 +6,7 @@ TacoMan fights the aliens invading Earth by throwing tiny tacos. Rishi's friends
 
 ## Play
 
-Online: https://fossilbrainz-kp.github.io/tacoman/
+Online: https://fossilbrainz-kp.github.io/Tacoman/
 
 Install it like an app, with its own icon and full screen, working offline after the first visit:
 
