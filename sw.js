@@ -1,6 +1,6 @@
 // Lets TacoMan open and play with no internet once it has been opened once.
 // Network first, so new versions arrive as soon as the device is online; the saved copy is the fallback.
-const CACHE = 'tacoman-v1';
+const CACHE = 'tacoman-v2';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
